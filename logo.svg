@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="lockwhy logo: a padlock with the letter N">
+  <rect width="128" height="128" rx="24" fill="#0f172a"/>
+  <path d="M42 58V44a22 22 0 0 1 44 0v14" fill="none" stroke="#38bdf8" stroke-width="9" stroke-linecap="round"/>
+  <rect x="26" y="56" width="76" height="56" rx="12" fill="#38bdf8"/>
+  <path d="M48 98V70l32 28V70" fill="none" stroke="#0f172a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
