@@ -52,4 +52,4 @@ python3 -m unittest discover -s tests
 
 ## License
 
-MIT
+Fork-and-Use License (permission required to modify)
